@@ -14,6 +14,7 @@ Vernam Cipher
 Hint system
 Progress saving
 Modular and clean code structure
+
 📁 Project Structure
 project/
 │
@@ -41,11 +42,13 @@ project/
 │   └── main.py
 │
 └── README.md
+
 🚀 How to Run
 Navigate to the project root folder:
 cd project
 Run the game:
 python main/main.py
+
 🕹️ Gameplay
 Each level presents an encrypted message.
 Your task is to decrypt it and enter the correct answer.
@@ -54,18 +57,21 @@ If incorrect → you can retry.
 ⌨️ Commands
 hint → shows a hint for the current level
 exit → exits the game
+
 🧩 Levels Overview
 Level	Cipher	Description
 1-2	Caesar	Basic shift cipher
 3-4	Vigenère	Key-based encryption
 5-6	Playfair	Digraph substitution
 7-8	Vernam	XOR-based encryption
+
 💾 Progress Saving
 
 Your progress is stored in:
 
 data/progress.json
 You can continue from where you left off.
+
 🧠 Learning Goals
 
 This project helps you understand:
@@ -74,6 +80,7 @@ Classical cryptography techniques
 CLI application development
 Modular Python design
 Problem-solving through puzzles
+
 ⚠️ Notes
 Do not hardcode answers in the game engine.
 All levels should be managed through JSON files.
