@@ -1,0 +1,8 @@
+{
+	"level_number": 6,
+	"cipher_type": "Playfair",
+	"description": "Playfair decryption under pressure.",
+	"ciphertext": "BMODZBXDNABEKUDMUIXMMOUVIF",
+	"answer": "HIDETHEGOLDINTHETREESTUMP",
+	"hint": "Key is PLAYFAIR EXAMPLE."
+}

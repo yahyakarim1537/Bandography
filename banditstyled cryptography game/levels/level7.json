@@ -1,0 +1,8 @@
+{
+  "level_number": 7,
+  "cipher_type": "Vernam",
+  "description": "This ciphertext is XOR-encrypted and encoded as hex.",
+  "ciphertext": "18001A19000D06000A18041E0E",
+  "answer": "SECRETMESSAGE",
+  "hint": "XOR with key KEY."
+}

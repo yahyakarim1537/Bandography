@@ -1,0 +1,8 @@
+{
+	"level_number": 1,
+	"cipher_type": "Caesar",
+	"description": "Decrypt this Caesar message. The shift is 3.",
+	"ciphertext": "KHOOR ZRUOG",
+	"answer": "HELLO WORLD",
+	"hint": "Shift every letter 3 steps backward."
+}

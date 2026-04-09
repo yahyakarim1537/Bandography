@@ -1,0 +1,8 @@
+{
+	"level_number": 4,
+	"cipher_type": "Vigenere",
+	"description": "Decrypt this with a repeating-key Vigenere method.",
+	"ciphertext": "RIJVSUYVJN",
+	"answer": "HELLOWORLD",
+	"hint": "Key is KEY."
+}

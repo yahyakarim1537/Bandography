@@ -1,0 +1,8 @@
+{
+	"level_number": 5,
+	"cipher_type": "Playfair",
+	"description": "Decrypt this Playfair pair stream.",
+	"ciphertext": "GATLMZCLRQTX",
+	"answer": "INSTRUMENTS",
+	"hint": "Use key MONARCHY and merge J with I."
+}

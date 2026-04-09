@@ -1,0 +1,8 @@
+{
+  "level_number": 8,
+  "cipher_type": "Vernam",
+  "description": "Final gate: decode this repeating-key XOR hex string.",
+  "ciphertext": "1A0E1C1C0606140A041D03",
+  "answer": "BANDITLEVEL",
+  "hint": "Key is XOR."
+}

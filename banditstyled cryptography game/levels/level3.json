@@ -1,0 +1,8 @@
+{
+	"level_number": 3,
+	"cipher_type": "Vigenere",
+	"description": "Break this Vigenere ciphertext.",
+	"ciphertext": "LXFOPVEFRNHR",
+	"answer": "ATTACKATDAWN",
+	"hint": "Classic example. Key is LEMON."
+}

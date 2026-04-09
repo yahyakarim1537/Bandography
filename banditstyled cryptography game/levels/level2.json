@@ -1,0 +1,8 @@
+{
+	"level_number": 2,
+	"cipher_type": "Caesar",
+	"description": "Another Caesar lock. The shift is 5.",
+	"ciphertext": "KNSI YMJ PJD",
+	"answer": "FIND THE KEY",
+	"hint": "Try rotating letters back by five."
+}
